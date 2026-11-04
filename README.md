@@ -29,3 +29,7 @@ The photographic observatory relief uses hand-authored approximate depth from a 
 ## Local viewing
 
 Run `python3 -m http.server 8000` in this folder, then open <http://127.0.0.1:8000/>. An internet connection is required to load X_ITE.
+
+## Kahoʻolawe texture correction — 2026-11-04
+
+Kahoʻolawe uses its own mapped region of CMPLab’s image, replacing the ocean imagery previously mapped onto the island. The alignment is approximate; existing geometry, Maui imagery, cameras and the UFO tour are preserved. See [source and license attribution](ATTRIBUTION.md).
