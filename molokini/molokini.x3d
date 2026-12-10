@@ -59,6 +59,7 @@
     
     <Anchor
         description='Click Molokini to open its Wikipedia article'
+        parameter='"target=_blank"'
         url='"https://en.wikipedia.org/wiki/Molokini"'>
     <Transform DEF='MOLOKINI_ISLAND_1'
         translation='-184.8673 -6.38731 192.9307'
