@@ -8,7 +8,7 @@ An interactive Maui world with a three-minute UFO sightseeing circuit and a phot
 
 ## Molokini
 
-[Open the standalone Molokini model viewer](molokini/). It loads the photogrammetry model separately from the Maui scene. The X3D file, texture, viewer page, and credits are together in molokini/.
+[Open the standalone Molokini model viewer](https://paulhugel.github.io/maui/molokini/). It loads the photogrammetry model separately from the Maui scene. The X3D file, texture, viewer page, and credits are together in molokini/.
 
 ## Controls
 
